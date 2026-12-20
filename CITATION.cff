@@ -1,19 +1,26 @@
 cff-version: 1.2.0
 title: "Learning Dynamics"
-version: "0.1.4"
-type: article
+version: "0.1.7"
 
 message: "If you use this work, please cite it using the DOI below."
 
-authors:
+authors: &authors
   - family-names: "Hermosis"
     given-names: "Eric"
     orcid: "https://orcid.org/0009-0001-3721-5203"
 
 doi: "10.5281/zenodo.18071680"
-date-released: "2025-12-28"
+date-released: "2026-12-19"
 
 url: "https://github.com/eric-hermosis/learning-dynamics"
+
+preferred-citation:
+  type: article
+  title: "Learning Dynamics"
+  authors: *authors
+  year: 2026
+  version: "0.1.7"
+  doi: "10.5281/zenodo.18071680"
 
 keywords:
   - machine learning
@@ -22,4 +29,4 @@ keywords:
   - thermodynamics
   - artificial intelligence
 
-license: "CC-BY-4.0" 
+license: "CC-BY-4.0"

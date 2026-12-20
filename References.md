@@ -1,27 +1,44 @@
+# References
+
+## lee_smooth
+
+```bibtex
 @book{lee_smooth,
   author    = {John M. Lee},
   title     = {Introduction to Smooth Manifolds},
-  edition   = {2},
+  edition   = {Second},
   publisher = {Springer},
   year      = {2013}
 }
+```
 
+## callen_thermo
+
+```bibtex
 @book{callen_thermo,
   author    = {Herbert B. Callen},
   title     = {Thermodynamics and an Introduction to Thermostatistics},
-  edition   = {2},
+  edition   = {Second},
   publisher = {Wiley},
   year      = {1985}
 }
+```
 
+## arnold_mechanics
+
+```bibtex
 @book{arnold_mechanics,
   author    = {Vladimir I. Arnold},
   title     = {Mathematical Methods of Classical Mechanics},
-  edition   = {2},
+  edition   = {Second},
   publisher = {Springer},
   year      = {1989}
 }
+```
 
+## cannas_symph
+
+```bibtex
 @book{cannas_symph,
   author    = {Ana Cannas da Silva},
   title     = {Lectures on Symplectic Geometry},
@@ -30,7 +47,11 @@
   publisher = {Springer},
   year      = {2001}
 }
+```
 
+## hamilton1834
+
+```bibtex
 @article{hamilton1834,
   author  = {William Rowan Hamilton},
   title   = {On a General Method in Dynamics},
@@ -39,28 +60,44 @@
   pages   = {247--308},
   year    = {1834}
 }
+```
 
+## bishop_dl
+
+```bibtex
 @book{bishop_dl,
   author    = {Christopher M. Bishop and Hannah Bishop},
   title     = {Deep Learning: Foundations and Concepts},
   publisher = {Springer International Publishing, Cham},
   year      = {2024}
 }
+```
 
+## brown_expsmooth
+
+```bibtex
 @book{brown_expsmooth,
   author    = {Robert G. Brown},
   title     = {Exponential Smoothing: Forecasting and Control},
   publisher = {Prentice-Hall},
   year      = {1956}
 }
- 
+```
+
+## krogh_weight_decay
+
+```bibtex
 @inproceedings{krogh_weight_decay,
   author    = {Anders Krogh and John A. Hertz},
   title     = {A Simple Weight Decay Can Improve Generalization},
   booktitle = {Advances in Neural Information Processing Systems},
   year      = {1992}
 }
+```
 
+## bottou_sgd
+
+```bibtex
 @inproceedings{bottou_sgd,
   author    = {Léon Bottou},
   title     = {Large-Scale Machine Learning with Stochastic Gradient Descent},
@@ -68,26 +105,38 @@
   pages     = {177--186},
   year      = {2010}
 }
- 
+```
+
+## baez_entropy
+
+```bibtex
 @misc{baez_entropy,
   author        = {John C. Baez},
   title         = {What Is Entropy?},
   year          = {2024},
   eprint        = {2409.09232},
   archivePrefix = {arXiv},
-  note          = {arXiv preprint}
+  note          = {arXiv:2409.09232}
 }
+```
 
+## vaidhyanathan_vradam
+
+```bibtex
 @misc{vaidhyanathan_vradam,
   author        = {Pranav Vaidhyanathan and Lucas Schorling and Natalia Ares and Michael A. Osborne},
-  title         = {A Physics-Inspired Optimizer: Velocity Regularized Adam},
+  title         = {A Physics-Inspired Optimizer: Velocity Regularized {Adam}},
   year          = {2025},
   eprint        = {2505.13196},
   archivePrefix = {arXiv},
   primaryClass  = {cs.LG},
-  note          = {arXiv preprint}
+  note          = {arXiv:2505.13196}
 }
+```
 
+## franca_conformal
+
+```bibtex
 @misc{franca_conformal,
   author        = {Guilherme França and Jeremias Sulam and Daniel P. Robinson and Renato Vidal},
   title         = {Conformal Symplectic and Relativistic Optimization},
@@ -95,9 +144,13 @@
   eprint        = {1903.04100},
   archivePrefix = {arXiv},
   primaryClass  = {math.OC},
-  note          = {arXiv preprint}
+  note          = {arXiv:1903.04100}
 }
+```
 
+## guskov_covariant
+
+```bibtex
 @misc{guskov_covariant,
   author        = {Dmitry Guskov and Vitaly Vanchurin},
   title         = {Covariant Gradient Descent},
@@ -105,21 +158,30 @@
   eprint        = {2504.05279},
   archivePrefix = {arXiv},
   primaryClass  = {cs.LG},
-  note          = {arXiv preprint}
+  note          = {arXiv:2504.05279}
 }
+```
 
+## kingma_adam
+
+```bibtex
 @misc{kingma_adam,
   author        = {Diederik P. Kingma and Jimmy Ba},
   title         = {Adam: A Method for Stochastic Optimization},
   year          = {2014},
   eprint        = {1412.6980},
   archivePrefix = {arXiv},
-  note          = {arXiv preprint}
+  note          = {arXiv:1412.6980}
 }
+```
 
+## hinton_nn
+
+```bibtex
 @misc{hinton_nn,
   author        = {Geoffrey Hinton},
   title         = {Neural Networks for Machine Learning, Lecture 6e},
   howpublished  = {Coursera (online course)},
   year          = {2012}
 }
+```

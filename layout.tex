@@ -1,0 +1,33 @@
+% Keep the article's original Latin Modern type and generous A4 margins.
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.6em plus .3em}{.75em}
+\titlespacing*{\subsection}{0pt}{1.25em plus .2em}{.55em}
+
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begin{center}
+    {\huge\bfseries \@title\par}
+    \vspace{.65em}
+    {\large \@author\par}
+    \vspace{.3em}
+    {\small \@date\par}
+  \end{center}
+  \vspace{.6em}}
+\makeatother
+
+\AtBeginDocument{%
+  \setlength{\parskip}{.8em plus 2pt minus 2pt}
+  % The following paragraph already adds space below each equation.
+  \setlength{\abovedisplayskip}{1em plus 2pt minus 1pt}
+  \setlength{\belowdisplayskip}{.4em plus 2pt minus 1pt}
+  \setlength{\abovedisplayshortskip}{.8em plus 2pt minus 1pt}
+  \setlength{\belowdisplayshortskip}{.4em plus 2pt minus 1pt}
+  \clubpenalty=10000
+  \widowpenalty=10000
+  \displaywidowpenalty=10000
+}
+\renewcommand{\bibsection}{\clearpage\section*{References}}
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{.65em plus 1pt minus 1pt}
